@@ -14,11 +14,11 @@ const CONFIG = {
 
 // Leave a link as '' to hide it. WhatsApp format: https://wa.me/94XXXXXXXXX
 const LINKS = {
-  whatsapp: '',
-  linkedin: '',
-  instagram: '',
-  facebook: '',
-  github: '',
+  whatsapp: 'https://wa.me/94789923790',
+  linkedin: 'https://www.linkedin.com/in/nethmi-nimansana-waththage-b3053934b?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
+  instagram: 'https://www.instagram.com/nethmi_nimansana?stkn=MW5icm1rd3NoeTBxNA%3D%3D&utm_source=qr',
+  facebook: 'https://www.facebook.com/profile.php?id=100093713042156&mibextid=wwXIfr&mibextid=wwXIfr',
+  github: 'https://github.com/NethmiNimansanaWaththage',
   gmail: 'mailto:' + CONFIG.email
 };
 
