@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nethmi Nimansana | Data Science &amp; AI/ML</title>
+<meta name="description" content="Portfolio of Nethmi Nimansana, a Mathematics and Computer Science undergraduate focused on data science, AI and machine learning.">
+<meta property="og:title" content="Nethmi Nimansana | Data Science &amp; AI/ML">
+<meta property="og:description" content="Projects, skills, certificates and contact details.">
+<meta property="og:image" content="assets/nethmi-photo.jpg">
+<meta name="theme-color" content="#060A13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234F8CFF'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EN%3C/text%3E%3C/svg%3E">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a href="#home" class="logo" aria-label="Home"><i>N</i><span>Nethmi Nimansana</span></a>
+    <nav class="links" id="topLinks" aria-label="Main"></nav>
+    <div class="bar-end">
+      <button class="icon-btn" id="themeBtn" aria-label="Switch colour theme"></button>
+      <a href="#contact" class="btn btn-sm">Let's talk</a>
+    </div>
+  </div>
+</header>
+
+<nav class="dock" id="dock" aria-label="Sections"></nav>
+
+<main>
+  <section id="home" class="hero">
+    <div class="orb o1"></div><div class="orb o2"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="pill"><span class="live"></span>Open to internships and collaborations</p>
+        <h1>Nethmi<br>Nimansana</h1>
+        <p class="role">I'm a <span id="rotator" aria-live="off">Data Science enthusiast</span></p>
+        <p class="lead">Mathematics and Computer Science undergraduate at the University of Sri Jayewardenepura, studying CIMA alongside. I like the point where statistics, code and finance meet.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View my work</a>
+          <a class="btn btn-ghost" href="assets/Nethmi_Nimansana_CV.pdf" download id="cvBtn"></a>
+        </div>
+        <ul class="facts" id="facts"></ul>
+      </div>
+      <figure class="stage">
+        <div class="ring"></div>
+        <img src="assets/nethmi-photo.jpg" alt="Portrait of Nethmi Nimansana" width="1080" height="932" fetchpriority="high">
+        <span class="chip c1">Σ Statistics</span>
+        <span class="chip c2">&lt;/&gt; Full-stack</span>
+        <span class="chip c3">ML models</span>
+      </figure>
+    </div>
+  </section>
+
+  <section id="exp" class="sec">
+    <div class="wrap">
+      <header class="sec-head"><h2>My experience</h2><p>My journey, certificates, societies and blog.</p></header>
+      <div class="exp-tabs" id="expTabs" role="tablist"></div>
+      <div id="expPanel" class="panel"></div>
+    </div>
+  </section>
+
+  <section id="skills" class="sec alt">
+    <div class="wrap">
+      <header class="sec-head"><h2>Skills</h2><p>What I build with, and the maths underneath it.</p></header>
+      <div class="bento" id="skillGrid"></div>
+    </div>
+  </section>
+
+  <section id="projects" class="sec">
+    <div class="wrap">
+      <header class="sec-head"><h2>Featured projects</h2><p>Course work, full-stack builds and data science notebooks. Tap a card for details.</p></header>
+      <div class="cards" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="sec alt">
+    <div class="wrap contact">
+      <div class="c-info">
+        <h2>Let's talk</h2>
+        <p>Have an internship, a project or a question about data and ML? Send a message and I'll reply by email.</p>
+        <button class="mail-copy" id="copyMail" type="button"></button>
+        <div class="socials" id="socials"></div>
+      </div>
+      <form class="form card" id="form" novalidate>
+        <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        <label>Subject<input name="subject" required maxlength="120"></label>
+        <label>Your message<textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+        <input type="text" name="botcheck" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <button class="btn" id="send" type="submit">Send message</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<dialog class="modal" id="pjModal" aria-label="Project details"></dialog>
+
+<footer class="foot"><div class="wrap"><span>© <span id="yr"></span> Nethmi Nimansana</span><a href="#home">Back to top</a></div></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
